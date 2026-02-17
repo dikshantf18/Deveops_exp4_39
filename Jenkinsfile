@@ -10,7 +10,7 @@ pipeline {
     stages {
         stage('Checkout Code') {
             steps {
-                git branch: 'main', url: 'https://github.com/dikshantf18/my-webpage'
+                git branch: 'main', url: 'https://github.com/dikshantf18/Deveops_exp4_39.git'
                  
             }
         }
